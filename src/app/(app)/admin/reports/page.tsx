@@ -81,7 +81,7 @@ export default async function ReportsPage() {
                   </span>
                 )}
                 <span className="text-xs text-gray-400 dark:text-gray-500 ml-auto">
-                  {new Date(r.created_at).toLocaleString()}
+                  {new Date(r.created_at).toLocaleString('en-US', { timeZone: 'America/New_York' })}
                 </span>
               </div>
               <p className="text-gray-900 dark:text-gray-100 mb-2">{q?.question_text}</p>
